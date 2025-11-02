@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "weather": {
+      "command": "C:\\Users\\anany\\weather\\.venv\\Scripts\\python.exe",
+      "args": ["weather.py"],
+      "env": {}
+    }
+  }
+}
